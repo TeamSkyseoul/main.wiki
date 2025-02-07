@@ -1,1 +1,2 @@
-1. Miro: https://url.kr/fdrgtx
+1. Miro (팀 회의용)
+https://url.kr/fdrgtx

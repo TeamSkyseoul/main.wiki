@@ -1,7 +1,7 @@
 # 스킬을 추가하는 방법
 
 ### 1. Assets/Create/Skill을 눌러 새로운 스킬을 추가한다. 추가된 스킬은 Assets/Prefabs/Skill 폴더에서 확인할 수 있다.
-<img src="https://github.com/user-attachments/assets/2e0b7e14-b696-496a-b483-c799c550f00b" width="50%" />   
+<img src="https://github.com/user-attachments/assets/2e0b7e14-b696-496a-b483-c799c550f00b" width="80%" />   
 
 ### 2. 생성된 프리펩에 에디터 모드로 진입하여 SkillComponent를 설정한다.
 ### 2-1. 3번 과정을 통해 만들어진 AttackBoxComponent를 AttackContainer에 연결한다.
